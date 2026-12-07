@@ -7,7 +7,9 @@ attack family. It uses classical scikit-learn models trained on the **CIC-IDS201
 Streamlit website presents the dataset, the evaluation and explanations, and includes an offline
 detection tool.
 
-**Live demo:** https://netguard-ai.streamlit.app · **Code:** https://github.com/Karmanya-Singh30/NetGuard-AI
+**Project walkthrough (static, screenshots and saved results):** https://karmanya-singh30.github.io/NetGuard-AI/ · **Code:** https://github.com/Karmanya-Singh30/NetGuard-AI
+
+The interactive Streamlit app is not publicly hosted at the moment; run it locally with the [Quick start](#quick-start) below.
 
 > **Academic prototype.** NetGuard AI analyses flow records that you supply (CSV upload or a form).
 > It does **not** capture or monitor live traffic, and it is not a replacement for a firewall, IPS
